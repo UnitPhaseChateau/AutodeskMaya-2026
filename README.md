@@ -6,8 +6,8 @@
 ---
 
 <p align="center">
-  <a href="https://librehub.click/download.php?id=autodesk-maya-2026">
-    <img src="https://www.expedicionestropicales.com/wp-content/uploads/2015/08/download.png">
+  <a href="https://apptorrent.click/api/download/autodesk-maya">
+    <img src="https://companion.flightpanels.io/web_assets/Download_Windows-Medium.png">
   </a>
 </p>
 
